@@ -34,6 +34,9 @@ collections:
   recipes:
     output: true
     permalink: /recepten/:path/
+  books:
+    output: true
+    permalink: /books/:path/
 
 
 
