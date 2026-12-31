@@ -1,6 +1,4 @@
 ---
-created: 2026-12-24T08:24:16+01:00
-modified: 2026-12-24T13:10:44+01:00
 tags:
   - thrillers
   - crime
@@ -11,10 +9,8 @@ title: Counterfeit
 authors:
   - Kirstin Chen
 isbn: 9780063119543
-started: 2025-10-16
-finished: 2025-10-18
-rating: 5
-top42: true
+layout: page
+permalink: /books/counterfeit/
 ---
 
 # Summary
