@@ -1,0 +1,26 @@
+header nav {
+  margin: 0 0 0 -40px;
+}
+
+header nav a {
+  margin-right: 20px;
+  color: #b5e853;
+  font-family: Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+  font-size: 16px;
+  text-decoration: none;
+  text-shadow: 0 0 5px rgba(181, 232, 83, 0.5);
+}
+
+header nav a:before {
+  content: "> ";
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+  header nav {
+    margin-left: 0;
+  }
+}
