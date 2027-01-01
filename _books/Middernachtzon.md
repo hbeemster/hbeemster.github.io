@@ -1,4 +1,9 @@
 ---
+tags:
+  - thrillers
+  - crime-fiction
+  - mystery
+  - nordic-noir
 authors:
   - Jo Nesbø
 layout: page

@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - thrillers
+  - psychological-thriller
+  - japanese-literature
 authors:
   - Ryu Murakami
 layout: page

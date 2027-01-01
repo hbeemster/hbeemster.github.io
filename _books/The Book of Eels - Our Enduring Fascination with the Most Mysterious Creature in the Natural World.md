@@ -1,4 +1,9 @@
 ---
+tags:
+  - science
+  - nature
+  - memoir
+  - philosophy
 authors:
   - Patrik Svensson
 layout: page

@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - speculative-fiction
+  - magical-realism
+  - dystopian-fiction
 authors:
   - Georgi Gospodinov
 layout: page

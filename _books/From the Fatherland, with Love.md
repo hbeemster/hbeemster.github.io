@@ -1,4 +1,9 @@
 ---
+tags:
+  - dystopian-fiction
+  - political-thrillers
+  - satire
+  - literary-fiction
 authors:
   - Ryu Murakami
 layout: page

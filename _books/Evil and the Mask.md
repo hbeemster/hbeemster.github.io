@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - mystery
+  - thrillers
+  - crime
 authors:
   - Fuminori Nakamura
 layout: page

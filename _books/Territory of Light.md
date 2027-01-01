@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - japanese-literature
+  - family-life
+  - translated-fiction
 authors:
   - Yūko Tsushima
 layout: page

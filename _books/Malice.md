@@ -1,4 +1,9 @@
 ---
+tags:
+  - mystery
+  - crime
+  - police-procedural
+  - japanese-fiction
 authors:
   - Keigo Higashino
 layout: page

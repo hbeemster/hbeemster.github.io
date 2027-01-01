@@ -1,4 +1,9 @@
 ---
+tags:
+  - science
+  - popular-science
+  - chemistry
+  - physics
 authors:
   - Mark Miodownik
 layout: page

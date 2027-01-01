@@ -1,4 +1,9 @@
 ---
+tags:
+  - science
+  - health
+  - nonfiction
+  - food-industry
 authors:
   - Chris van Tulleken
 layout: page

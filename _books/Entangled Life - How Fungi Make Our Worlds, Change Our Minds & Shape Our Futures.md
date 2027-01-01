@@ -1,4 +1,10 @@
 ---
+tags:
+  - science
+  - nature
+  - biology
+  - environment
+  - nonfiction
 authors:
   - Merlin Sheldrake
 layout: page

@@ -1,4 +1,9 @@
 ---
+tags:
+  - mystery
+  - thriller
+  - crime-fiction
+  - literary-fiction
 authors:
   - Natsuo Kirino
 layout: page

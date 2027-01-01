@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - satire
+  - political-fiction
+  - city-life
 authors:
   - Andrew O'Hagan
 layout: page

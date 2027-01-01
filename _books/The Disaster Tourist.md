@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - dystopian-fiction
+  - thrillers
+  - satire
 authors:
   - Yun Ko-eun
 layout: page

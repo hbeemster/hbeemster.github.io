@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - historical-fiction
+  - thrillers
+  - world-war-ii
 authors:
   - Jeroen Olyslaegers
 layout: page

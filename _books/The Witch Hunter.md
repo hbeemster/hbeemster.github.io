@@ -1,4 +1,9 @@
 ---
+tags:
+  - thrillers
+  - mystery
+  - nordic-noir
+  - occult-fiction
 authors:
   - Max Seeck
 layout: page

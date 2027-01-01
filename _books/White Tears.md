@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - mystery
+  - thrillers
+  - historical-fiction
 authors:
   - Hari Kunzru
 layout: page

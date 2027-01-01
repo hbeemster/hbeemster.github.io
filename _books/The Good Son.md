@@ -1,4 +1,9 @@
 ---
+tags:
+  - thrillers
+  - mystery
+  - psychological-fiction
+  - literary-fiction
 authors:
   - You-Jeong Jeong
 layout: page

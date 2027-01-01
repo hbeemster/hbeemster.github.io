@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - fantasy
+  - mystery
+  - translated-fiction
 authors:
   - David Mitchell
 layout: page

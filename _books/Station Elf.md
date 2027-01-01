@@ -1,4 +1,9 @@
 ---
+tags:
+  - science-fiction
+  - literary-fiction
+  - dystopian-fiction
+  - pandemic-fiction
 authors:
   - Emily St. John Mandel
 layout: page

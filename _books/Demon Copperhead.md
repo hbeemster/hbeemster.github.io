@@ -1,4 +1,8 @@
 ---
+tags:
+  - literary-fiction
+  - social-issues
+  - coming-of-age
 authors:
   - Barbara Kingsolver
 layout: page

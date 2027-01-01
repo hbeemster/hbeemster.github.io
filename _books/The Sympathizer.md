@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - historical-fiction
+  - espionage
+  - war-fiction
 authors:
   - Viet Thanh Nguyen
 layout: page

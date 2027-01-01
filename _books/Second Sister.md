@@ -1,4 +1,9 @@
 ---
+tags:
+  - mystery
+  - thriller
+  - crime
+  - technological-thriller
 authors:
   - Chan Ho-Kei
 layout: page

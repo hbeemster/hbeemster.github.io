@@ -1,4 +1,8 @@
 ---
+tags:
+  - literary-fiction
+  - science-fiction
+  - horror
 authors:
   - Sayaka Murata
 layout: page

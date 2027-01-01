@@ -1,4 +1,9 @@
 ---
+tags:
+  - fantasy
+  - science-fiction
+  - speculative-fiction
+  - post-apocalyptic
 authors:
   - N.K. Jemisin
 layout: page

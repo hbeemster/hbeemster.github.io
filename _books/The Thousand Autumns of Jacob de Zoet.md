@@ -1,4 +1,10 @@
 ---
+tags:
+  - historical-fiction
+  - literary-fiction
+  - romance
+  - japan-history
+  - adventure
 authors:
   - David Mitchell
 layout: page

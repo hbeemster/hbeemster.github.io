@@ -1,4 +1,9 @@
 ---
+tags:
+  - science-fiction
+  - historical-fiction
+  - time-travel
+  - literary-fiction
 authors:
   - Octavia E. Butler
 layout: page

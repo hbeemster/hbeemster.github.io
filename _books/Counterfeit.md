@@ -1,4 +1,9 @@
 ---
+tags:
+  - thrillers
+  - crime
+  - contemporary-fiction
+  - literary-fiction
 authors:
   - Kirstin Chen
 layout: page

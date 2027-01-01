@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - historical-fiction
+  - japanese-literature
+  - autobiographical-fiction
 authors:
   - Shūgorō Yamamoto
 layout: page

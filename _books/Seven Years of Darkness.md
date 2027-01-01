@@ -1,4 +1,9 @@
 ---
+tags:
+  - psychological-thrillers
+  - mystery
+  - crime-fiction
+  - korean-literature
 authors:
   - You-Jeong Jeong
 layout: page

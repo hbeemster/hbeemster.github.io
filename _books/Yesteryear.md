@@ -1,4 +1,9 @@
 ---
+tags:
+  - thrillers
+  - horror
+  - satire
+  - historical-fiction
 authors:
   - Caro Claire Burke
 layout: page

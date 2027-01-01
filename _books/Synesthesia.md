@@ -1,4 +1,9 @@
 ---
+tags:
+  - science
+  - psychology
+  - neuroscience
+  - nonfiction
 authors:
   - Richard E. Cytowic
 layout: page

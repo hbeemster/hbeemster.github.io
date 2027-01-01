@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - japanese-literature
+  - coming-of-age
+  - family-drama
 authors:
   - Natsuko Imamura
 layout: page

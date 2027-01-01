@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - psychological-horror
+  - dark-comedy
+  - transgressive-fiction
 authors:
   - Iain Banks
 layout: page

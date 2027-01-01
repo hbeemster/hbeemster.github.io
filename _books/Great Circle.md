@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - historical-fiction
+  - adventure
+  - aviation
 authors:
   - Maggie Shipstead
 layout: page

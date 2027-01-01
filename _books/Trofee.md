@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - thrillers
+  - ethics
+  - postcolonial-fiction
 authors:
   - Gaea Schoeters
 layout: page

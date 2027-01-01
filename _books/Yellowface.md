@@ -1,4 +1,9 @@
 ---
+tags:
+  - literary-fiction
+  - thrillers
+  - satire
+  - dark-humor
 authors:
   - R.F. Kuang
 layout: page

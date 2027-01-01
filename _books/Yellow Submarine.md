@@ -1,4 +1,10 @@
 ---
+tags:
+  - literary-fiction
+  - coming-of-age
+  - grief-and-loss
+  - identity
+  - iceland
 authors:
   - Jón Kalman Stefánsson
 layout: page

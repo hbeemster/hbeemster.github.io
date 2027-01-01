@@ -1,4 +1,9 @@
 ---
+tags:
+  - non-fiction
+  - history
+  - journalism
+  - war
 authors:
   - Martha Gellhorn
 layout: page
