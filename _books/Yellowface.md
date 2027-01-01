@@ -1,4 +1,6 @@
 ---
+authors:
+  - R.F. Kuang
 layout: page
 permalink: /books/yellowface/
 ---

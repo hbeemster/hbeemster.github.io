@@ -1,4 +1,6 @@
 ---
+authors:
+  - Chris van Tulleken
 layout: page
 permalink: /books/ultra-processed-people-the-science-behind-the-food-that-isn-t-food/
 ---

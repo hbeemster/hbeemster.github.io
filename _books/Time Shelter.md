@@ -1,4 +1,6 @@
 ---
+authors:
+  - Georgi Gospodinov
 layout: page
 permalink: /books/time-shelter/
 ---

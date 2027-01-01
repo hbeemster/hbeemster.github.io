@@ -1,4 +1,6 @@
 ---
+authors:
+  - Kirstin Chen
 layout: page
 permalink: /books/counterfeit/
 ---

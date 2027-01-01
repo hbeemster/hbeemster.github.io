@@ -1,4 +1,6 @@
 ---
+authors:
+  - Octavia E. Butler
 layout: page
 permalink: /books/kindred/
 ---

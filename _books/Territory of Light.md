@@ -1,4 +1,6 @@
 ---
+authors:
+  - Yūko Tsushima
 layout: page
 permalink: /books/territory-of-light/
 ---

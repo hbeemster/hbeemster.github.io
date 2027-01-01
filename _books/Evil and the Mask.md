@@ -1,4 +1,6 @@
 ---
+authors:
+  - Fuminori Nakamura
 layout: page
 permalink: /books/evil-and-the-mask/
 ---

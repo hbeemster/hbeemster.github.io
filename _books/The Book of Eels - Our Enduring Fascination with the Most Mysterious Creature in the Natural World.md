@@ -1,4 +1,6 @@
 ---
+authors:
+  - Patrik Svensson
 layout: page
 permalink: /books/the-book-of-eels-our-enduring-fascination-with-the-most-mysterious-creature-in-the-natural-world/
 ---

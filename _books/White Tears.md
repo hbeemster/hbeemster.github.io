@@ -1,4 +1,6 @@
 ---
+authors:
+  - Hari Kunzru
 layout: page
 permalink: /books/white-tears/
 ---

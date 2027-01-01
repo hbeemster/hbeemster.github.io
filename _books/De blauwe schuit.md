@@ -1,4 +1,6 @@
 ---
+authors:
+  - Shūgorō Yamamoto
 layout: page
 permalink: /books/de-blauwe-schuit/
 ---

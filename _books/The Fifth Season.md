@@ -1,4 +1,6 @@
 ---
+authors:
+  - N.K. Jemisin
 layout: page
 permalink: /books/the-fifth-season/
 ---

@@ -1,4 +1,6 @@
 ---
+authors:
+  - You-Jeong Jeong
 layout: page
 permalink: /books/seven-years-of-darkness/
 ---

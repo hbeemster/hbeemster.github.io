@@ -1,4 +1,6 @@
 ---
+authors:
+  - Martha Gellhorn
 layout: page
 permalink: /books/the-face-of-war/
 ---

@@ -1,4 +1,6 @@
 ---
+authors:
+  - Jeroen Olyslaegers
 layout: page
 permalink: /books/will/
 ---

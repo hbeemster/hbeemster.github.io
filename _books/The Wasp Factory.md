@@ -1,4 +1,6 @@
 ---
+authors:
+  - Iain Banks
 layout: page
 permalink: /books/the-wasp-factory/
 ---

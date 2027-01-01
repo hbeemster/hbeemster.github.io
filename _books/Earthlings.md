@@ -1,4 +1,6 @@
 ---
+authors:
+  - Sayaka Murata
 layout: page
 permalink: /books/earthlings/
 ---

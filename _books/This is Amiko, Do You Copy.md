@@ -1,4 +1,6 @@
 ---
+authors:
+  - Natsuko Imamura
 layout: page
 permalink: /books/this-is-amiko-do-you-copy/
 ---

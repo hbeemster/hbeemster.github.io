@@ -1,4 +1,6 @@
 ---
+authors:
+  - Keigo Higashino
 layout: page
 permalink: /books/the-devotion-of-suspect-x/
 ---

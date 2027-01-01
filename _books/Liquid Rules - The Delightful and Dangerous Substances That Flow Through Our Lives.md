@@ -1,4 +1,6 @@
 ---
+authors:
+  - Mark Miodownik
 layout: page
 permalink: /books/liquid-rules-the-delightful-and-dangerous-substances-that-flow-through-our-lives/
 ---

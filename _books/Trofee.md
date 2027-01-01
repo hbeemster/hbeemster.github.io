@@ -1,4 +1,6 @@
 ---
+authors:
+  - Gaea Schoeters
 layout: page
 permalink: /books/trofee/
 ---

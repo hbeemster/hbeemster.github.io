@@ -1,4 +1,6 @@
 ---
+authors:
+  - Emily St. John Mandel
 layout: page
 permalink: /books/station-elf/
 ---

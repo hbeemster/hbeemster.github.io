@@ -1,4 +1,6 @@
 ---
+authors:
+  - Yun Ko-eun
 layout: page
 permalink: /books/the-disaster-tourist/
 ---

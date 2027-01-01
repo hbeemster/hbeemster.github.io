@@ -1,4 +1,6 @@
 ---
+authors:
+  - Andrew O'Hagan
 layout: page
 permalink: /books/caledonian-road/
 ---

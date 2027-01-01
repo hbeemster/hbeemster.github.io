@@ -1,4 +1,6 @@
 ---
+authors:
+  - Viet Thanh Nguyen
 layout: page
 permalink: /books/the-sympathizer/
 ---

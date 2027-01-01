@@ -1,4 +1,6 @@
 ---
+authors:
+  - Richard E. Cytowic
 layout: page
 permalink: /books/synesthesia/
 ---

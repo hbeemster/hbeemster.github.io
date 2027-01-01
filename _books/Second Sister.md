@@ -1,4 +1,6 @@
 ---
+authors:
+  - Chan Ho-Kei
 layout: page
 permalink: /books/second-sister/
 ---

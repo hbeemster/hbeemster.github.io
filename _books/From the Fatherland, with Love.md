@@ -1,4 +1,6 @@
 ---
+authors:
+  - Ryu Murakami
 layout: page
 permalink: /books/from-the-fatherland-with-love/
 ---

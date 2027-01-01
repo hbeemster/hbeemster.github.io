@@ -1,4 +1,6 @@
 ---
+authors:
+  - Merlin Sheldrake
 layout: page
 permalink: /books/entangled-life-how-fungi-make-our-worlds-change-our-minds-shape-our-futures/
 ---

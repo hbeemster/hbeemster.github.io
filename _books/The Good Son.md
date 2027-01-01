@@ -1,4 +1,6 @@
 ---
+authors:
+  - You-Jeong Jeong
 layout: page
 permalink: /books/the-good-son/
 ---

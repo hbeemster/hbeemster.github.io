@@ -1,4 +1,6 @@
 ---
+authors:
+  - Caro Claire Burke
 layout: page
 permalink: /books/yesteryear/
 ---

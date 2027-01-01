@@ -1,4 +1,6 @@
 ---
+authors:
+  - Jón Kalman Stefánsson
 layout: page
 permalink: /books/yellow-submarine/
 ---

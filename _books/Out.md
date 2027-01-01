@@ -1,4 +1,6 @@
 ---
+authors:
+  - Natsuo Kirino
 layout: page
 permalink: /books/out/
 ---

@@ -1,4 +1,6 @@
 ---
+authors:
+  - Max Seeck
 layout: page
 permalink: /books/the-witch-hunter/
 ---

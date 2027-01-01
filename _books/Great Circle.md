@@ -1,4 +1,6 @@
 ---
+authors:
+  - Maggie Shipstead
 layout: page
 permalink: /books/great-circle/
 ---

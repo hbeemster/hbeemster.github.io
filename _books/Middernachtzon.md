@@ -1,4 +1,6 @@
 ---
+authors:
+  - Jo Nesbø
 layout: page
 permalink: /books/middernachtzon/
 ---

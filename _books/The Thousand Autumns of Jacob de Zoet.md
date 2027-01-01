@@ -1,4 +1,6 @@
 ---
+authors:
+  - David Mitchell
 layout: page
 permalink: /books/the-thousand-autumns-of-jacob-de-zoet/
 ---

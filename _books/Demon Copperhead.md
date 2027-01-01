@@ -1,4 +1,6 @@
 ---
+authors:
+  - Barbara Kingsolver
 layout: page
 permalink: /books/demon-copperhead/
 ---
