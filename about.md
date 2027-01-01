@@ -14,4 +14,4 @@ If I'm not working you can find me reading a book snugged up in my [favorite cha
 
 [NKI]: https://www.nki.nl/
 [AvL]: https://www.avl.nl/
-[favorite chair] https://www.harvink.nl/product/splinter-laag-noten-opera/
+[favorite chair]: https://www.harvink.nl/product/splinter-laag-noten-opera/
