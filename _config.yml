@@ -39,6 +39,13 @@ collections:
     output: true
     permalink: /books/:path/
 
+defaults:
+  - scope:
+      path: ""
+      type: books
+    values:
+      layout: book
+
 
 
 # Exclude from processing.
