@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780593199664
 title: The Witch Hunter
 authors:
   - Max Seeck
-isbn: 9780593199664
+isbn: "9780593199664"
 started: 2022-10-16
 finished: 2022-10-25
 rating: 5

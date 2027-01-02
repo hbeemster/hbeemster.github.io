@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780544850194
 title: "Liquid Rules: The Delightful and Dangerous Substances That Flow Through Our Lives"
 authors:
   - Mark Miodownik
-isbn: 9780544850194
+isbn: "9780544850194"
 started: 2019-05-10
 finished:
 rating: 5

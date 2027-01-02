@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789046817483
 title: Tijdmeters
 authors:
   - David Mitchell
-isbn: 9789046817483
+isbn: "9789046817483"
 started: 2017-11-26
 finished:
 rating: 5

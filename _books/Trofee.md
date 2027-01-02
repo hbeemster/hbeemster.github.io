@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789021423883
 title: Trofee
 authors:
   - Gaea Schoeters
-isbn: 9789021423883
+isbn: "9789021423883"
 started: 2022-10-14
 finished: 2022-10-16
 rating: 5

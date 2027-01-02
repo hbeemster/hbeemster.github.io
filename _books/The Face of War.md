@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780871132116
 title: The Face of War
 authors:
   - Martha Gellhorn
-isbn: 9780871132116
+isbn: "9780871132116"
 started: 2026-01-10
 finished: 2026-01-23
 rating: 5

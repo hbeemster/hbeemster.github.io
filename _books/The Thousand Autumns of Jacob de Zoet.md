@@ -11,7 +11,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781400065455
 title: The Thousand Autumns of Jacob de Zoet
 authors:
   - David Mitchell
-isbn: 9781400065455
+isbn: "9781400065455"
 started: 2017-11-26
 finished: 2026-04-26
 rating: 5

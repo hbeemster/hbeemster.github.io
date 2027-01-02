@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780062968814
 title: "The Book of Eels: Our Enduring Fascination with the Most Mysterious Creature in the Natural World"
 authors:
   - Patrik Svensson
-isbn: 9780062968814
+isbn: "9780062968814"
 started: 2021-06-24
 finished: 2021-07-05
 rating: 5

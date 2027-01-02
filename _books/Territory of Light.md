@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780241312193
 title: Territory of Light
 authors:
   - Yūko Tsushima
-isbn: 9780241312193
+isbn: "9780241312193"
 started: 2022-12-27
 finished: 2022-12-28
 rating: 4.5

@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781640094161
 title: The Disaster Tourist
 authors:
   - Yun Ko-eun
-isbn: 9781640094161
+isbn: "9781640094161"
 started: 2022-04-18
 finished: 2022-04-23
 rating: 4

@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781908968456
 title: From the Fatherland, with Love
 authors:
   - Ryu Murakami
-isbn: 9781908968456
+isbn: "9781908968456"
 started: 2021-12-25
 finished: 2022-01-16
 rating: 5

@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780312375065
 title: The Devotion of Suspect X
 authors:
   - Keigo Higashino
-isbn: 9780312375065
+isbn: "9780312375065"
 started: 2021-07-31
 finished:
 rating: 5

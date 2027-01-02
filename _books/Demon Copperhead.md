@@ -9,7 +9,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789402329995
 title: Demon Copperhead
 authors:
   - Barbara Kingsolver
-isbn: 9789402329995
+isbn: "9789402329995"
 started: 2026-09-09
 finished: 2026-09-24
 rating: 5

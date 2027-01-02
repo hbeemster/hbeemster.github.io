@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781250035608
 title: Malice
 authors:
   - Keigo Higashino
-isbn: 9781250035608
+isbn: "9781250035608"
 started: 2020-12-28
 finished: 2020-12-31
 rating: 5

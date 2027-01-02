@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780802129475
 title: Second Sister
 authors:
   - Chan Ho-Kei
-isbn: 9780802129475
+isbn: "9780802129475"
 started: 2022-03-12
 finished: 2022-03-31
 rating: 5

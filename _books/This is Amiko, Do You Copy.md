@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781782279792
 title: This is Amiko, Do You Copy?
 authors:
   - Natsuko Imamura
-isbn: 9781782279792
+isbn: "9781782279792"
 started: 2024-12-28
 finished: 2024-12-29
 rating: 5

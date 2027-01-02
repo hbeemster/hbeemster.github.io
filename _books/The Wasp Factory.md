@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780684853154
 title: The Wasp Factory
 authors:
   - Iain Banks
-isbn: 9780684853154
+isbn: "9780684853154"
 started: 2019-05-07
 finished:
 rating: 5

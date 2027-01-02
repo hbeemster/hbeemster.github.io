@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781782274247
 title: Will
 authors:
   - Jeroen Olyslaegers
-isbn: 9781782274247
+isbn: "9781782274247"
 started: 2025-01-12
 finished: 2025-01-18
 rating: 5

@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780802123459
 title: The Sympathizer
 authors:
   - Viet Thanh Nguyen
-isbn: 9780802123459
+isbn: "9780802123459"
 started: 2026-05-13
 finished: 2026-05-25
 rating: 4.25

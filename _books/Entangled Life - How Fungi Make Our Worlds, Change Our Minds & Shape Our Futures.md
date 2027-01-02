@@ -11,7 +11,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780525510314
 title: "Entangled Life: How Fungi Make Our Worlds, Change Our Minds & Shape Our Futures"
 authors:
   - Merlin Sheldrake
-isbn: 9780525510314
+isbn: "9780525510314"
 started: 2021-01-01
 finished: 2021-01-10
 rating: 4

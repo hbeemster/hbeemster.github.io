@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780143035695
 title: In the Miso Soup
 authors:
   - Ryu Murakami
-isbn: 9780143035695
+isbn: "9780143035695"
 started: 2021-01-10
 finished: 2021-01-16
 rating: 5

@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781400078370
 title: Out
 authors:
   - Natsuo Kirino
-isbn: 9781400078370
+isbn: "9781400078370"
 started: 2023-12-23
 finished: 2024-01-02
 rating: 4.5

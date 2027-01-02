@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780451493699
 title: White Tears
 authors:
   - Hari Kunzru
-isbn: 9780451493699
+isbn: "9780451493699"
 started: 2021-08-15
 finished: 2021-08-22
 rating: 5

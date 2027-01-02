@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780143134244
 title: Seven Years of Darkness
 authors:
   - You-Jeong Jeong
-isbn: 9780143134244
+isbn: "9780143134244"
 started: 2021-03-19
 finished: 2021-03-26
 rating: 5

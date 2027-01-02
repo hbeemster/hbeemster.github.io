@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789028454057
 title: Yesteryear
 authors:
   - Caro Claire Burke
-isbn: 9789028454057
+isbn: "9789028454057"
 started: 2026-10-03
 finished: 2026-10-08
 rating: 5

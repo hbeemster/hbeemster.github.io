@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780063119543
 title: Counterfeit
 authors:
   - Kirstin Chen
-isbn: 9780063119543
+isbn: "9780063119543"
 started: 2025-10-16
 finished: 2025-10-18
 rating: 5

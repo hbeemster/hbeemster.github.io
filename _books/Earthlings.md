@@ -9,7 +9,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781783785674
 title: Earthlings
 authors:
   - Sayaka Murata
-isbn: 9781783785674
+isbn: "9781783785674"
 started: 2020-12-26
 finished:
 rating: 5

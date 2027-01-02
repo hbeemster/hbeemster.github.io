@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780143038634
 title: Piercing
 authors:
   - Ryu Murakami
-isbn: 9780143038634
+isbn: "9780143038634"
 started: 2020-12-26
 finished: 2020-12-27
 rating: 5

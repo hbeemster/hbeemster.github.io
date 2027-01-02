@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781616952129
 title: Evil and the Mask
 authors:
   - Fuminori Nakamura
-isbn: 9781616952129
+isbn: "9781616952129"
 started: 2023-06-04
 finished: 2023-06-11
 rating: 5

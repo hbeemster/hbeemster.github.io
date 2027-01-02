@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780356504889
 title: The Fifth Season
 authors:
   - N.K. Jemisin
-isbn: 9780356504889
+isbn: "9780356504889"
 started: 2018-09-21
 finished: 2026-06-16
 rating: 4.5

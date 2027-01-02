@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780008532772
 title: Yellowface
 authors:
   - R.F. Kuang
-isbn: 9780008532772
+isbn: "9780008532772"
 started: 2024-02-18
 finished: 2024-03-01
 rating: 4

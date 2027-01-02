@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789023499985
 title: Middernachtzon
 authors:
   - Jo Nesbø
-isbn: 9789023499985
+isbn: "9789023499985"
 started: 2019-08-07
 finished:
 rating: 5

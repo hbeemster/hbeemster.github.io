@@ -11,7 +11,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789026365317
 title: Yellow Submarine
 authors:
   - Jón Kalman Stefánsson
-isbn: 9789026365317
+isbn: "9789026365317"
 started: 2025-05-17
 finished: 2025-05-20
 rating: 5

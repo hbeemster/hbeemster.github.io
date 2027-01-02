@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780143131953
 title: The Good Son
 authors:
   - You-Jeong Jeong
-isbn: 9780143131953
+isbn: "9780143131953"
 started: 2021-06-05
 finished: 2021-06-11
 rating: 5

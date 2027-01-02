@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780262535090
 title: Synesthesia
 authors:
   - Richard E. Cytowic
-isbn: 9780262535090
+isbn: "9780262535090"
 started: 2024-11-17
 finished: 2024-12-01
 rating: 4.25

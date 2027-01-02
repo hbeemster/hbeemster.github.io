@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9789028222076
 title: De blauwe schuit
 authors:
   - Shūgorō Yamamoto
-isbn: 9789028222076
+isbn: "9789028222076"
 started: 2023-10-07
 finished: 2024-04-07
 rating: 5

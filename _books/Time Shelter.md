@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781324090953
 title: Time Shelter
 authors:
   - Georgi Gospodinov
-isbn: 9781324090953
+isbn: "9781324090953"
 started: 2024-04-13
 finished: 2024-04-21
 rating: 5

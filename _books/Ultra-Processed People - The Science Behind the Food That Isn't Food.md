@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781324036722
 title: "Ultra-Processed People: The Science Behind the Food That Isn't Food"
 authors:
   - Chris van Tulleken
-isbn: 9781324036722
+isbn: "9781324036722"
 started: 2023-10-08
 finished: 2023-10-30
 rating: 4.5

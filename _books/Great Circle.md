@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9780525656975
 title: Great Circle
 authors:
   - Maggie Shipstead
-isbn: 9780525656975
+isbn: "9780525656975"
 started: 2022-01-16
 finished: 2022-02-01
 rating: 5

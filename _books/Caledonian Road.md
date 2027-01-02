@@ -10,7 +10,7 @@ source: https://app.thestorygraph.com/browse?search_term=9781324074878
 title: Caledonian Road
 authors:
   - Andrew O'Hagan
-isbn: 9781324074878
+isbn: "9781324074878"
 started: 2025-04-21
 finished: 2025-05-06
 rating: 5
