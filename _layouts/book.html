@@ -1,0 +1,11 @@
+---
+layout: page
+---
+<ul class="book-meta">
+  <li><strong>Tags:</strong> {{ page.tags | join: ", " }}</li>
+  <li><strong>Title:</strong> <a href="{{ page.source }}" target="_blank" rel="noopener">{{ page.title }}</a></li>
+  <li><strong>Authors:</strong> {{ page.authors | join: ", " }}</li>
+  <li><strong>ISBN:</strong> {{ page.isbn }}</li>
+</ul>
+
+{{ content }}
