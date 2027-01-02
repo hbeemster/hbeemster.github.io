@@ -37,7 +37,7 @@ collections:
     permalink: /recepten/:path/
   books:
     output: true
-    permalink: /books/:path/
+    permalink: /books/:title/
 
 defaults:
   - scope:
